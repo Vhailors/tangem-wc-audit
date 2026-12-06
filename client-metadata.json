@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/Vhailors/tangem-wc-audit/main/client-metadata.json",
+  "client_id": "https://vhailors.github.io/tangem-wc-audit/client-metadata.json",
   "client_name": "Tangem Wallet Command (audit replica rc-20280642be)",
   "redirect_uris": ["http://127.0.0.1:8787/oauth/callback", "http://localhost:8787/oauth/callback"],
   "grant_types": ["client_credentials", "authorization_code", "refresh_token"],
